@@ -1,0 +1,61 @@
+🧪 Test Direct Reporting (New Implementation)
+===========================================
+🌐 Initializing Enhanced Proxy Service...
+🔄 Fetching and validating proxies...
+🔄 Fetching proxies from multiple sources...
+🔍 Trying source: api.proxyscrape.com
+⏳ Waiting for proxy service...
+✅ Found 672 proxies from api.proxyscrape.com
+✅ Fetched 672 valid proxies from 4 sources
+🧪 Testing 20 proxies (max 20 concurrent)...
+✅ Validated 669 working proxies
+✅ Enhanced Proxy Service Initialized with 669 validated proxies
+🌐 Initializing Direct Report Service (Browser-based)...
+✅ Direct Report Service initialized successfully
+
+📱 Testing WhatsApp Direct Report...
+✅ Found contact element: "passer au contenu", clicking...
+🚫 Proxy http://103.252.89.130:8080 marked as unhealthy (success rate: 0.0%)
+⚠️ Proxy attempt failed, retrying direct connection without proxy...
+✅ Found contact element: "passer au contenu", clicking...
+✅ Found contact element: "appelsrestez en contact grâce aux appels vocaux et vidéo.", clicking...
+✅ Found contact element: "contactez-nous", clicking...
+WhatsApp Result: {
+  success: false,
+  method: 'whatsapp_contact_form',
+  error: 'No contact form found or submission failed',
+  proxy: null
+}
+
+📸 Testing Instagram Direct Report...
+Trying Instagram URL: https://help.instagram.com/contact/1652567838289083
+⚠️ Failed to process https://help.instagram.com/contact/1652567838289083: Navigation timeout of 45000 ms exceeded
+Trying Instagram URL: https://help.instagram.com/477434105947433
+⚠️ Failed to process https://help.instagram.com/477434105947433: Navigation timeout of 45000 ms exceeded
+Trying Instagram URL: https://www.instagram.com/accounts/report/
+✅ Found 1 forms and 5 inputs on https://www.instagram.com/accounts/report/
+✅ Found submit button "", clicking...
+Trying Instagram URL: https://help.instagram.com/
+🚫 Proxy http://161.35.70.36:8888 marked as unhealthy (success rate: 0.0%)
+⚠️ Proxy attempt failed, retrying direct connection without proxy...
+Trying Instagram URL: https://help.instagram.com/contact/1652567838289083
+✅ Found 0 forms and 1 inputs on https://help.instagram.com/contact/1652567838289083
+Trying Instagram URL: https://help.instagram.com/477434105947433
+Trying Instagram URL: https://www.instagram.com/accounts/report/
+✅ Found 0 forms and 2 inputs on https://www.instagram.com/accounts/report/
+✅ Found submit button "autoriser tous les cookies", clicking...
+Instagram Result: {
+  success: true,
+  method: 'instagram_help_form',
+  message: 'Report submitted via Instagram help form (https://www.instagram.com/accounts/report/)',
+  proxy: null
+}
+
+📊 Final Stats: {
+  initialized: true,
+  totalReports: 4,
+  successful: 1,
+  failed: 3,
+  successRate: 25
+}
+🔚 Direct Report Service closed
